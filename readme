@@ -1,0 +1,13 @@
+* version: V1.0
+* NOTE(s): 这段程序用来对一个给定的缓冲区进行模拟环形队列的管理
+*                   程序本身不会自动分配缓冲区空间,用户需要自己负责分配空间,并且要保证不直接访问缓存区
+*                   // 在某处分配内存空间
+*                   queue_type buffer[BUFFER_SIZE];
+*                   ring_queue que,*ptr_que;
+*                   unsigned char err;
+*                   // 初始化
+*                   ptr_que = ring_queue_init(&que,buffer,BUFFER_SIZE,&err);
+*                   if(err == RQ_ERR_NONE  ){
+*                     // 初始化成功,使用其他函数
+*                   }
+* History : 2017/12/5   the original version of RingQueueStruct.
